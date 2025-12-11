@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    background: #ffeef7;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.player {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #ff9bcf;
+    text-align: center;
+}
+
+.song-info h3 {
+    margin: 10px 0 5px;
+}
+
+#progress, #volume {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.controls button {
+    font-size: 20px;
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    background: #ff9bd3;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #ff6bbd;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
